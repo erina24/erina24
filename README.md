@@ -1,8 +1,14 @@
 ![Erina Yamashita — Web開発ポートフォリオ](assets/profile-banner.svg)
 
-札幌を拠点に、Ms.EngineerでWeb開発を学んでいます。
+札幌を拠点に、Ms.EngineerでWeb開発を学んでいます。使いやすいUIと、日常や業務の課題を解決するアプリづくりに取り組んでいます。
 
 ## 制作実績
+
+### STOKKA（ストッカ）
+
+備蓄食品の登録・期限管理から、家族に合う食事提案、買い物リストまでをつなぐローリングストック支援アプリです。4人チームで、画面モック・共通UI・初回4ステップ、写真AI読み取り機能、今日のごはん・災害時メニューなどの画面、開発環境の整備と結合確認を担当しました。写真はGemma 4で入力候補を作り、利用者が確認・修正してから保存する仕組みです。
+
+[リポジトリ・担当範囲](https://github.com/erina24/stokka-portfolio)
 
 ### きまログ
 
@@ -24,4 +30,4 @@
 
 ---
 
-**主な使用技術** · TypeScript · React · Next.js · PostgreSQL
+**主な使用技術** · TypeScript · React · Next.js · Python · FastAPI · PostgreSQL · Docker
