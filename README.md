@@ -1,5 +1,3 @@
-![Erina Yamashita — Web開発ポートフォリオ](assets/profile-banner.svg)
-
 札幌を拠点に、Ms.EngineerでWeb開発を学んでいます。使いやすいUIと、日常や業務の課題を解決するアプリづくりに取り組んでいます。
 
 ## 制作実績
